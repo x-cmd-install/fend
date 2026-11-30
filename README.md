@@ -48,12 +48,12 @@ Total: **27,107** lines of code across **86** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 1 | 0 | 5 | 0 | 2 | 4 |
-| 90d | 2026-08-31 | 1 | 0 | 5 | 0 | 2 | 4 |
-| last180d | 2026-06-02 | 1 | 0 | 15 | 0 | 3 | 7 |
-| 360d | 2025-12-04 | 2 | 2 | 17 | 0 | 10 | 22 |
-| last720d | 2024-12-09 | 4 | 12 | 17 | 11 | 23 | 88 |
+| 30d | 2026-10-31 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-01 | 1 | 0 | 5 | 0 | 2 | 4 |
+| 90d | 2026-09-01 | 1 | 0 | 5 | 0 | 2 | 4 |
+| last180d | 2026-06-03 | 1 | 0 | 15 | 0 | 3 | 7 |
+| 360d | 2025-12-05 | 2 | 2 | 17 | 0 | 10 | 22 |
+| last720d | 2024-12-10 | 4 | 12 | 17 | 11 | 23 | 88 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for fend lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:56:37Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:13:26Z._
