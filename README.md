@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,074 · **Forks**: 75 · **Open issues**: 183 · **Contributors**: 38
+- **Stars**: 1,075 · **Forks**: 75 · **Open issues**: 183 · **Contributors**: 38
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-04 | 1 | 0 | 5 | 0 | 1 | 4 |
-| 90d | 2026-09-04 | 1 | 0 | 5 | 0 | 2 | 4 |
-| last180d | 2026-06-06 | 1 | 0 | 15 | 0 | 3 | 7 |
-| 360d | 2025-12-08 | 2 | 2 | 17 | 0 | 10 | 22 |
-| last720d | 2024-12-13 | 4 | 12 | 17 | 11 | 23 | 86 |
+| 30d | 2026-11-04 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-05 | 1 | 0 | 5 | 0 | 1 | 4 |
+| 90d | 2026-09-05 | 1 | 0 | 5 | 0 | 2 | 4 |
+| last180d | 2026-06-07 | 1 | 0 | 15 | 0 | 3 | 7 |
+| 360d | 2025-12-09 | 2 | 2 | 17 | 0 | 10 | 22 |
+| last720d | 2024-12-14 | 4 | 12 | 17 | 11 | 23 | 86 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for fend lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:10:20Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:33:04Z._
