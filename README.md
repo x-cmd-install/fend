@@ -14,11 +14,11 @@ x install fend
 
 ## Code insight
 
-Total: **27,108** lines of code across **86** files in the top 5 languages.
+Total: **27,107** lines of code across **86** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 20,876 | 403 | 2,489 | 55 |
+| Rust | 20,879 | 403 | 2,489 | 55 |
 | Json | 4,666 | 0 | 4 | 8 |
 | TypeScript | 524 | 11 | 59 | 11 |
 | Sh | 318 | 22 | 65 | 7 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.5.9` (2026-10-21)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-25
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,085 · **Forks**: 76 · **Open issues**: 183 · **Contributors**: 38
+- **Stars**: 1,087 · **Forks**: 76 · **Open issues**: 183 · **Contributors**: 38
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 169 · **Open PRs**: 18 · **Closed issues**: 119 · **Open issues**: 64 · **Commits**: 2049
+- **Releases**: 68 · **Merged PRs**: 169 · **Open PRs**: 18 · **Closed issues**: 119 · **Open issues**: 64 · **Commits**: 2051
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-25 | 0 | 0 | 3 | 0 | 1 | 1 |
-| 90d | 2026-09-25 | 1 | 0 | 5 | 0 | 2 | 5 |
-| last180d | 2026-06-27 | 1 | 0 | 15 | 0 | 3 | 8 |
-| 360d | 2025-12-29 | 2 | 2 | 17 | 0 | 9 | 21 |
-| last720d | 2025-01-03 | 4 | 12 | 17 | 11 | 23 | 85 |
+| 30d | 2026-11-25 | 0 | 0 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-26 | 0 | 0 | 3 | 0 | 1 | 3 |
+| 90d | 2026-09-26 | 1 | 0 | 5 | 0 | 2 | 7 |
+| last180d | 2026-06-28 | 1 | 0 | 15 | 0 | 3 | 10 |
+| 360d | 2025-12-30 | 2 | 2 | 17 | 0 | 9 | 23 |
+| last720d | 2025-01-04 | 4 | 12 | 17 | 11 | 23 | 87 |
 
 ## Release assets
 
@@ -77,16 +77,6 @@ Lowest-scoring checks:
 | [fend-1.5.9-windows-x64.msi](https://github.com/printfn/fend/releases/download/v1.5.9/fend-1.5.9-windows-x64.msi) | 2.3 MiB | `native/win/x64` |
 | [fend.1](https://github.com/printfn/fend/releases/download/v1.5.9/fend.1) | 50.6 KiB | `other` |
 
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/fend). **15** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.5.9` | ✅ latest |
-| Nix unstable | `1.5.9` | ✅ latest |
-| Void | `1.5.9` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for fend lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fend` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +86,4 @@ Install metadata for fend lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:00:41Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:57:52Z._
