@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,087 · **Forks**: 76 · **Open issues**: 183 · **Contributors**: 38
+- **Stars**: 1,088 · **Forks**: 76 · **Open issues**: 183 · **Contributors**: 38
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-26 | 0 | 0 | 3 | 0 | 1 | 3 |
-| 90d | 2026-09-26 | 1 | 0 | 5 | 0 | 2 | 7 |
-| last180d | 2026-06-28 | 1 | 0 | 15 | 0 | 3 | 10 |
-| 360d | 2025-12-30 | 2 | 2 | 17 | 0 | 9 | 23 |
-| last720d | 2025-01-04 | 4 | 12 | 17 | 11 | 23 | 87 |
+| 30d | 2026-11-26 | 0 | 0 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-27 | 0 | 0 | 3 | 0 | 1 | 3 |
+| 90d | 2026-09-27 | 1 | 0 | 5 | 0 | 2 | 7 |
+| last180d | 2026-06-29 | 1 | 0 | 15 | 0 | 3 | 10 |
+| 360d | 2025-12-31 | 2 | 1 | 17 | 0 | 9 | 23 |
+| last720d | 2025-01-05 | 4 | 12 | 17 | 11 | 23 | 87 |
 
 ## Release assets
 
@@ -77,6 +77,16 @@ Lowest-scoring checks:
 | [fend-1.5.9-windows-x64.msi](https://github.com/printfn/fend/releases/download/v1.5.9/fend-1.5.9-windows-x64.msi) | 2.3 MiB | `native/win/x64` |
 | [fend.1](https://github.com/printfn/fend/releases/download/v1.5.9/fend.1) | 50.6 KiB | `other` |
 
+## Distribution status
+
+Reported by **22** distros on [repology.org](https://repology.org/project/fend). **15** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.5.9` | ✅ latest |
+| Nix unstable | `1.5.9` | ✅ latest |
+| Void | `1.5.9` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for fend lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fend` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +96,4 @@ Install metadata for fend lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:57:52Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:40:52Z._
