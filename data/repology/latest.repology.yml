@@ -1,9 +1,23 @@
+- repo: homebrew
+  srcname: fend
+  visiblename: fend
+  version: 1.5.9
+  origversion: null
+  status: newest
+  summary: Arbitrary-precision unit-aware calculator
+- repo: homebrew
+  srcname: fend
+  visiblename: fend
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Arbitrary-precision unit-aware calculator
 - repo: aur
   srcname: fend
   binname: fend
   visiblename: fend
   version: 1.5.9
-  origversion: 1.5.9-1
+  origversion: 1.5.9-2
   status: newest
   summary: Arbitrary-precision unit-aware calculator
   maintainers:
@@ -24,6 +38,18 @@
     - funami@aur
   licenses:
     - MIT
+- repo: freebsd
+  srcname: math/fend
+  binname: fend
+  visiblename: math/fend
+  version: 1.5.9
+  origversion: 1.5.9_1
+  status: newest
+  summary: Arbitrary-precision unit-aware calculator
+  maintainers:
+    - yuri@freebsd.org
+  categories:
+    - math
 - repo: aosc
   srcname: app-utils/fend
   binname: fend
@@ -63,32 +89,6 @@
   version: 1.5.9
   origversion: null
   status: newest
-  summary: Arbitrary-precision unit-aware calculator
-- repo: freebsd
-  srcname: math/fend
-  binname: fend
-  visiblename: math/fend
-  version: 1.5.9
-  origversion: 1.5.9_1
-  status: newest
-  summary: Arbitrary-precision unit-aware calculator
-  maintainers:
-    - yuri@freebsd.org
-  categories:
-    - math
-- repo: homebrew
-  srcname: fend
-  visiblename: fend
-  version: 1.5.9
-  origversion: null
-  status: newest
-  summary: Arbitrary-precision unit-aware calculator
-- repo: homebrew
-  srcname: fend
-  visiblename: fend
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Arbitrary-precision unit-aware calculator
 - repo: macports
   srcname: math/fend
@@ -202,7 +202,7 @@
   binname: fend
   visiblename: fend
   version: 1.5.9
-  origversion: 1.5.9-1
+  origversion: 1.5.9-2
   status: newest
   summary: Arbitrary-precision unit-aware calculator
   maintainers:
