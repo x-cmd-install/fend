@@ -26,13 +26,13 @@ Total: **27,107** lines of code across **86** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.9 / 10**
+Overall score: **4.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 4/26 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 3/26 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 2 | 0 | 1 | 3 |
-| last60d | 2026-11-01 | 0 | 0 | 3 | 0 | 2 | 3 |
-| 90d | 2026-10-02 | 1 | 0 | 7 | 0 | 2 | 7 |
-| last180d | 2026-07-04 | 1 | 0 | 17 | 0 | 4 | 10 |
-| 360d | 2026-01-05 | 2 | 0 | 19 | 0 | 10 | 19 |
-| last720d | 2025-01-10 | 4 | 10 | 19 | 10 | 24 | 83 |
+| 30d | 2026-12-02 | 0 | 0 | 2 | 0 | 1 | 3 |
+| last60d | 2026-11-02 | 0 | 0 | 3 | 0 | 2 | 3 |
+| 90d | 2026-10-03 | 1 | 0 | 7 | 0 | 2 | 7 |
+| last180d | 2026-07-05 | 1 | 0 | 17 | 0 | 4 | 10 |
+| 360d | 2026-01-06 | 2 | 0 | 19 | 0 | 10 | 19 |
+| last720d | 2025-01-11 | 4 | 10 | 19 | 10 | 24 | 83 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for fend lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:20:23Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:52:15Z._
